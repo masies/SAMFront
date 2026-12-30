@@ -52,6 +52,7 @@ function App() {
         <Typography.Text className="app-footer__text">
           © 2026 SAM Risk Predictor. All rights reserved.
         </Typography.Text>
+        {/* Restore the institutional logos after publication.
         <div className="app-footer__logos" aria-label="Institutional logos">
           <img
             src="logo_san_raf.png"
@@ -64,6 +65,7 @@ function App() {
             className="app-footer__logo"
           />
         </div>
+        */}
       </Footer>
     </Layout>
   );
